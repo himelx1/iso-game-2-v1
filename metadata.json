@@ -1,0 +1,6 @@
+{
+  "name": "Isometric Pixel World",
+  "description": "A mobile-first 2D isometric pixel-art world generator backed by a 3D grid with seeded Perlin noise terrain, rivers, and biomes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
